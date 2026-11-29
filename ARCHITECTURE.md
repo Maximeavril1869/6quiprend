@@ -59,3 +59,19 @@ Hypothèse à vérifier sur le vrai Supabase : la table `parties` accepte `jeu =
 | `6qp.settings.v1` | mode, robots, objectif, prénoms, animations rapides |
 | `6qp.online.v1` | partie en ligne → siège de cet appareil |
 | `foyer_session_v1` | session de connexion (partagée entre les jeux) |
+
+## Identité visuelle (8, 2026-11-29)
+
+Palette « Néon » (mode sombre uniquement, iPhone et iPad Pro toujours en sombre).
+
+| Rôle | Valeur |
+|---|---|
+| Fond | #12081F |
+| Surfaces | #231238 / #2E1A4A |
+| Bordures | #3A2260 |
+| Texte | #F5EEFF |
+| Texte secondaire | #B9A6D6 |
+| Accent | #FF3EA5 |
+
+Emplacement : `style.css` (variables `--felt`, `--gold`… et quelques couleurs en dur).
+Polices : Avenir Next, titres Gill Sans (système iOS, rien n'est chargé depuis le réseau).

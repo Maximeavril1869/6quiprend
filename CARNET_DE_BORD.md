@@ -65,3 +65,11 @@ Opérations :
 ## 2026-11-14 — Test e2e stabilisé (pas de changement de version)
 1. Le contrôle « le tour 1 se termine … (9 ou moins) » échouait ~3 fois sur 10 : la boucle de test joue sur les deux appareils et pouvait déjà avoir joué le tour 2 de Max, dont la main est alors masquée (0 carte lue). Défaut du test, pas du jeu.
 2. `main_ok()` accepte ce cas. 12 exécutions de suite : 60 vérifications, 0 échec.
+
+## 2026-11-29 — 8 : nouvelle identité visuelle « Néon » (mode sombre)
+
+- Palette D : fond #12081F, surfaces #231238 / #2E1A4A, bordures #3A2260, texte #F5EEFF, texte secondaire #B9A6D6, accent #FF3EA5.
+- Polices : Avenir Next, titres Gill Sans (polices système d'iOS, aucune police chargée depuis le réseau : l'app reste locale et hors ligne).
+- Couleurs : `style.css` (variables `--felt`, `--gold`… et quelques couleurs en dur).
+- Le « tapis vert » devient un tapis violet ; l'or devient le rose de la palette. Les faces de cartes ne changent pas.
+- Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
