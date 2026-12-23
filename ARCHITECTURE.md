@@ -75,3 +75,7 @@ Palette « Néon » (mode sombre uniquement, iPhone et iPad Pro toujours en somb
 
 Emplacement : `style.css` (variables `--felt`, `--gold`… et quelques couleurs en dur).
 Polices : Avenir Next, titres Gill Sans (système iOS, rien n'est chargé depuis le réseau).
+
+## Cache partagé entre applications
+
+Toutes les applications du compte partagent la même origine GitHub Pages. `sw.js` ne doit donc effacer que ses propres anciens caches (préfixe `6quiprend-v`), jamais ceux des autres.

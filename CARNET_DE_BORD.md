@@ -73,3 +73,9 @@ Opérations :
 - Couleurs : `style.css` (variables `--felt`, `--gold`… et quelques couleurs en dur).
 - Le « tapis vert » devient un tapis violet ; l'or devient le rose de la palette. Les faces de cartes ne changent pas.
 - Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
+
+## 2026-12-23 — 9 : correction du cache hors ligne
+
+1. Cause : tous les jeux partagent la même adresse GitHub Pages, donc le même espace de caches. À l'activation, `sw.js` effaçait tous les caches sauf le sien, y compris ceux des autres applications, qui ne s'ouvraient alors plus hors ligne.
+2. `sw.js` n'efface plus que les caches dont le nom commence par `6quiprend-v`.
+3. `APP_VERSION` 9, cache `6quiprend-v9`, fichiers `?v=9`.
