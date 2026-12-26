@@ -7,6 +7,10 @@ Journal des opérations du projet, pour pouvoir le reprendre sans rien perdre.
 - Modes : contre l'ordinateur et **en ligne** (2 humains sur 2 appareils + robots). Passe-passe et face à face supprimés.
 - Version 4 (plateau). Testé en navigateur simulé uniquement ; l'en ligne n'a pas encore été essayé sur de vrais appareils pour ce jeu.
 
+## 2026-12-26 — 10 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## À faire
 
 - Essayer l'en ligne sur de vrais appareils (iPhone / iPad / téléphone Android) et corriger ce qui sort des essais.

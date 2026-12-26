@@ -79,3 +79,7 @@ Polices : Avenir Next, titres Gill Sans (système iOS, rien n'est chargé depuis
 ## Cache partagé entre applications
 
 Toutes les applications du compte partagent la même origine GitHub Pages. `sw.js` ne doit donc effacer que ses propres anciens caches (préfixe `6quiprend-v`), jamais ceux des autres.
+
+## Tactile
+
+Pas de zoom au double appui : style et garde dans le `<head>` de chaque page.
